@@ -1,0 +1,52 @@
+profile.LOW=Low (N5000 default)
+profile.MEDIUM=Medium (shadows on)
+profile.FASTEST=Fastest (no extras)
+
+screen.SCR_LIGHT=Lighting
+screen.SCR_SHADOW=Shadows
+screen.SCR_WORLD=World
+screen.SCR_LOOK=Look
+screen.SCR_POST=Post Processing
+
+option.TORCH_WARMTH=Torch Warmth
+option.TORCH_WARMTH.comment=0 = pale yellow, 1 = deep orange.
+option.TORCH_INTENSITY=Torch Intensity
+option.GLOW_STRENGTH=Light Glow
+option.GLOW_STRENGTH.comment=Brightens pixels that are lit by torches. Costs nothing.
+option.EMISSIVE_BOOST=Emissive Blocks
+option.EMISSIVE_BOOST.comment=Makes torches, lava, glowstone and lanterns glow.
+option.LEAF_TRANSLUCENCY=Leaf Translucency
+option.LEAF_TRANSLUCENCY.comment=Sunlight shines through leaves.
+option.AO=Ambient Occlusion
+option.AO.comment=Cheap depth-based AO (4 samples).
+option.AO_STRENGTH=AO Strength
+
+option.SHADOWS=Shadows
+option.SHADOWS.comment=Off by default. Heavy for an Intel UHD 605. Try it at 6 chunks.
+option.SHADOW_RES=Shadow Resolution
+option.SHADOW_DIST=Shadow Distance
+option.SHADOW_QUALITY=Shadow Taps
+option.SHADOW_QUALITY.comment=1 = fastest, 4 = softer edges.
+
+option.FOG_DENSITY=Fog Density
+option.WAVING_FOLIAGE=Waving Foliage
+option.WAVE_STRENGTH=Wave Strength
+option.WATER_OPACITY=Water Opacity
+option.WATER_WAVES=Water Ripples
+option.WATER_WAVES.comment=Rippling surface with a sky reflection and sun glint. Math only, cheap.
+
+option.ALBEDO_VIBRANCE=Block Vibrance
+option.SKY_VIBRANCE=Sky Vibrance
+option.COLOR_GRADE=Colour Grade
+option.COLOR_GRADE.comment=Warm highlights, cool shadows.
+option.BLOOM=Bloom
+option.BLOOM.comment=Cheap 4-tap bloom. Turn it off if you need more FPS.
+option.BLOOM_STRENGTH=Bloom Strength
+
+option.FXAA=Anti-Aliasing (FXAA-lite)
+option.SHARPEN=Sharpen
+option.SHARPEN_STRENGTH=Sharpen Strength
+option.EXPOSURE=Exposure
+option.TONEMAP_STRENGTH=Tonemap Strength
+option.SATURATION=Saturation
+option.VIGNETTE=Vignette

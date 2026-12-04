@@ -1,0 +1,20 @@
+name: Build shader pack
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zip the shaders folder
+        run: |
+          mkdir -p dist
+          zip -r dist/LiteShaderN5000.zip shaders
+          unzip -l dist/LiteShaderN5000.zip | tail -n 5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LiteShaderN5000
+          path: dist/LiteShaderN5000.zip
