@@ -4,6 +4,9 @@ on:
   push:
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   zip:
     runs-on: ubuntu-latest
@@ -18,3 +21,12 @@ jobs:
         with:
           name: LiteShaderN5000
           path: dist/LiteShaderN5000.zip
+      - name: Publish a release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.0.${{ github.run_number }}" dist/LiteShaderN5000.zip \
+            --title "Lite Shader Pack N5000 v1.0.${{ github.run_number }}" \
+            --notes "Download LiteShaderN5000.zip and put it, still zipped, in .minecraft/shaderpacks. Untested in game." \
+            --target "${{ github.sha }}"

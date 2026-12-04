@@ -22,7 +22,7 @@ The torch glow is applied while shading terrain, and the bloom is a 4-tap blur i
 
 ## Install (Windows)
 
-1. Download `LiteShaderN5000.zip` from the latest run in the repository's Actions tab (artifact `LiteShaderN5000`). Unzip the artifact once to get the pack zip. Do not unzip the pack itself.
+1. Download `LiteShaderN5000.zip` from the repository's Releases page (latest release). Do not unzip it.
 2. Put `LiteShaderN5000.zip` in `%appdata%\.minecraft\shaderpacks`.
 3. In Minecraft open Options > Video Settings > Shader Packs and pick it. With Iris the button is in Video Settings too.
 4. Open Shader Pack Settings. The profile is `Low (N5000 default)`. `Medium` turns shadows on.
